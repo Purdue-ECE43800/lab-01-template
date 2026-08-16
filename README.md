@@ -22,9 +22,9 @@ real and synthetic signals.
 
 1. Git clone the repository.
 
-2. Open a new Terminal, run the command `jupyter notebook` and open `lab01_report.ipynb`.
+2. Open a new Terminal, run the command `jupyter notebook` and open `lab1_report.ipynb`.
 
-3. Complete the lab report `lab01_report.ipynb`.
+3. Complete the lab report `lab1_report.ipynb`.
 
 ## Submission
 
